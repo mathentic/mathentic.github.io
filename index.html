@@ -3,70 +3,67 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Mathentic writes about math contests, publishes worksheets, makes videos, and teaches online lessons."
-    />
-    <title>Mathentic</title>
-    <style>
-      :root {
-        color-scheme: light;
-        font-family:
-          Arial,
-          Helvetica,
-          sans-serif;
-        color: #171717;
-        background: #fafafa;
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-
-      body {
-        min-height: 100vh;
-        margin: 0;
-      }
-
-      main {
-        width: min(100% - 3rem, 720px);
-        min-height: 100vh;
-        margin-inline: auto;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        padding-block: 4rem;
-      }
-
-      h1 {
-        margin: 0;
-        font-size: clamp(3rem, 10vw, 6rem);
-        line-height: 0.95;
-        letter-spacing: -0.06em;
-      }
-
-      p {
-        max-width: 600px;
-        margin: 2rem 0 0;
-        font-size: clamp(1.1rem, 2.5vw, 1.4rem);
-        line-height: 1.6;
-      }
-
-      .soon {
-        margin-top: 4rem;
-        color: #555;
-        font-size: 0.95rem;
-      }
-    </style>
+    <meta name="description" content="Math olympiad materials, worksheets, and blogs in English and Kazakh. Follow Mathentic and Silkway Math on YouTube." />
+    <title>mathentic — math olympiad materials</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main>
-      <h1>Hello. This is Mathentic.</h1>
-      <p>
-        We write about math contests, publish worksheets, make videos, and
-        teach online lessons.
-      </p>
-      <p class="soon">More coming soon.</p>
+      <header class="intro">
+        <h1>mathentic</h1>
+        <p class="subtitle">math olympiad materials</p>
+      </header>
+
+      <section class="language-section" aria-labelledby="english-title">
+        <h2 id="english-title">In English</h2>
+        <nav class="social-links" aria-label="Mathentic channels">
+          <a class="social-link" data-destination="youtube" href="https://www.youtube.com/@mathentic">
+            <svg class="logo youtube-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="2" y="6" width="28" height="20" rx="6" fill="currentColor"/><path d="M13 11L22 16L13 21Z" fill="white"/></svg>
+            <span><span class="link-title">YouTube</span><span class="link-address">youtube.com/@mathentic</span></span>
+          </a>
+          <a class="social-link" data-destination="substack" href="https://blog.mathentic.com">
+            <svg class="logo substack-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M5 3H27V6H5ZM5 9H27V12H5ZM5 15H27V30L16 23L5 30Z" fill="currentColor"/></svg>
+            <span><span class="link-title">Substack</span><span class="link-address">blog.mathentic.com</span></span>
+          </a>
+          <a class="social-link" data-destination="tiktok" href="https://www.tiktok.com/@mathentic">
+            <svg class="logo tiktok-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M19 3H23C23.5 6.5 25.5 8.5 29 9V13C26.8 13 24.8 12.3 23 11V22A9 9 0 1 1 15 13V17A5 5 0 1 0 19 22Z" fill="currentColor"/></svg>
+            <span><span class="link-title">TikTok</span><span class="link-address">tiktok.com/@mathentic</span></span>
+          </a>
+        </nav>
+
+        <div class="resources">
+          <p class="section-description">Worksheets &amp; blogs</p>
+          <!-- Add each published worksheet or blog post as a new list item. -->
+          <ul class="resource-list">
+            <li><a href="https://blog.mathentic.com">Mathentic blog</a><span class="resource-type">Blog</span></li>
+          </ul>
+          <p class="availability">Worksheets coming soon.</p>
+        </div>
+      </section>
+
+      <section class="language-section" lang="kk" aria-labelledby="kazakh-title">
+        <h2 id="kazakh-title">Қазақша</h2>
+        <div class="kazakh-channel">
+          <a class="social-link" href="https://www.youtube.com/@silkwaymath">
+            <svg class="logo youtube-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="2" y="6" width="28" height="20" rx="6" fill="currentColor"/><path d="M13 11L22 16L13 21Z" fill="white"/></svg>
+            <span><span class="link-title">Silkway Math <span class="channel-language">· Қазақша</span></span><span class="link-address">youtube.com/@silkwaymath</span></span>
+          </a>
+          <a class="social-link" href="https://www.threads.com/@palzhanov">
+            <svg class="logo threads-logo" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false"><path d="M26 10C24 4 19 3 16 3C8 3 4 8 4 16C4 25 9 29 16 29C23 29 28 25 28 20C28 15 24 12 18 12C13 12 10 14 10 18C10 21 13 23 16 22C20 21 21 18 21 14C21 9 18 7 15 8C13 8 12 9 11 10" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span><span class="link-title">Threads <span class="channel-language">· Жеке парақша</span></span><span class="link-address">threads.com/@palzhanov</span></span>
+          </a>
+        </div>
+
+        <div class="resources kazakh-resources">
+          <p class="section-description">Есеп жинақтары мен блогтар</p>
+          <!-- Add Kazakh worksheets and blog posts here as they become available. -->
+          <p class="availability">Материалдар жақында қосылады.</p>
+        </div>
+      </section>
+      <footer class="site-footer">
+        <p>This site is maintained by <a href="https://palzhanov.com">Yerbol Palzhanov</a>.</p>
+      </footer>
     </main>
+    <script src="links.js"></script>
   </body>
 </html>
