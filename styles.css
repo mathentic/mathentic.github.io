@@ -64,6 +64,7 @@ a:focus-visible { outline: 2px solid #28664e; outline-offset: 5px; }
 .youtube-logo { color: #d93431; }
 .substack-logo { color: #df6b24; }
 .link-title { display: block; font-weight: 600; font-size: .9375rem; }
+.link-description { font-weight: 400; color: #626b66; }
 .link-address { display: block; font-size: .875rem; color: #626b66; overflow-wrap: anywhere; }
 
 .resources { margin-top: 2.25rem; }
@@ -75,7 +76,6 @@ h2 { margin: 0; font-size: 1.25rem; font-weight: 600; letter-spacing: -.025em; }
 .resource-type { flex-shrink: 0; font-size: .875rem; color: #626b66; }
 .availability { margin: 1rem 0 0; color: #626b66; font-size: .9375rem; }
 .kazakh-channel { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
-.channel-language { color: #626b66; font-weight: 400; }
 .kazakh-resources { margin-top: 2.25rem; }
 
 .site-footer {
